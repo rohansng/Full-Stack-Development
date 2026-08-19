@@ -1,0 +1,38 @@
+/* Flexbox container */
+.container {
+
+    /* Enable flexbox */
+    display: flex;
+
+    /* Arrange items vertically */
+    flex-direction: column;
+
+    /* Center items horizontally */
+    align-items: center;
+}
+
+
+/* Individual items */
+.item {
+
+    width: 200px;
+
+    text-align: center;
+
+    border: 1px solid black;
+
+    padding: 10px;
+
+    margin-top: 10px;
+
+    margin-bottom: 10px;
+}
+
+
+/* Inverted triangle */
+.arrow {
+
+    font-size: 18px;
+
+    margin-right: 8px;
+}

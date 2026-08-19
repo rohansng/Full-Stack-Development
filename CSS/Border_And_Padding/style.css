@@ -1,0 +1,107 @@
+/* ==========================================================
+   CSS BORDER & BORDER-RADIUS
+   ==========================================================
+
+   Border:
+   Creates a line around an element.
+
+   Syntax:
+   border: width style color;
+
+   Example:
+   border: 4px solid black;
+
+   Border Radius:
+   Makes the corners rounded.
+
+   Syntax:
+   border-radius: value;
+
+   Larger value = More rounded corners
+   ========================================================== */
+
+.card {
+
+    /* Text color */
+    color: #222222;
+
+    /* Background color */
+    background: lightgray;
+
+    /* Width of the card */
+    width: 300px;
+
+    /* Center the card horizontally */
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+
+    /* ------------------------------------------------------
+       EXAMPLE 1
+       Dotted Border
+
+       Uncomment this and comment the others.
+    ------------------------------------------------------ */
+
+    /*
+    border: 8px dotted #ffffff;
+    */
+
+    /* ------------------------------------------------------
+       EXAMPLE 2
+       Solid Blue Border with Huge Radius
+
+       Very large border-radius creates a pill/capsule shape.
+    ------------------------------------------------------ */
+
+    /*
+    border: 8px solid blue;
+    border-radius: 1000px;
+    */
+
+    /* ------------------------------------------------------
+       EXAMPLE 3 (FINAL CHALLENGE)
+       Rounded Rectangle
+    ------------------------------------------------------ */
+
+    border: 4px solid #222222;
+    border-radius: 20px;
+
+    /* Padding */
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+}
+
+/* ==========================================================
+   QUICK NOTES
+
+   border: 4px solid black;
+
+   4px    → Border thickness
+   solid  → Border style
+   black  → Border color
+
+   Common Border Styles:
+   ---------------------
+   solid
+   dotted
+   dashed
+   double
+   groove
+   ridge
+   inset
+   outset
+   none
+
+   Border Radius Examples:
+   -----------------------
+   border-radius: 0px;
+   border-radius: 10px;
+   border-radius: 20px;
+   border-radius: 50px;
+   border-radius: 1000px;
+
+   More radius = More rounded corners.
+   ========================================================== */

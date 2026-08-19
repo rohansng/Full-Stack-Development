@@ -1,0 +1,53 @@
+/* ===================================================
+   GOOGLE CLONE
+   Lesson: Centering Our Content
+   =================================================== */
+
+/* ==========================
+   Main Container
+   ========================== */
+
+.main {
+
+    /* Push the Google section down */
+    margin-top: 100px;
+}
+
+
+/* ==========================
+   Google Logo
+   ========================== */
+
+.logo-img {
+
+    /* Display as a block element */
+    display: block;
+
+    /* Set logo width */
+    width: 200px;
+
+    /* Add space below the logo */
+    margin-bottom: 20px;
+
+    /* Center the logo horizontally */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ==========================
+   Search Input
+   ========================== */
+
+.search-input {
+
+    /* Display as a block element */
+    display: block;
+
+    /* Set search box width */
+    width: 400px;
+
+    /* Center the search box horizontally */
+    margin-left: auto;
+    margin-right: auto;
+}

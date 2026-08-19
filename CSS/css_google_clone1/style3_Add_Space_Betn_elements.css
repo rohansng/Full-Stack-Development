@@ -1,0 +1,36 @@
+/* ===================================================
+   GOOGLE CLONE
+   Lesson: Add Space Between Our Elements
+   =================================================== */
+
+/* Main container */
+.main {
+
+    /* Push the entire Google section down */
+    margin-top: 100px;
+}
+
+
+/* Google Logo */
+.logo-img {
+
+    /* Make the image behave like a block element */
+    display: block;
+
+    /* Set the logo width */
+    width: 200px;
+
+    /* Add space below the logo */
+    margin-bottom: 20px;
+}
+
+
+/* Search Input */
+.search-input {
+
+    /* Make the input behave like a block element */
+    display: block;
+
+    /* Set the search box width */
+    width: 400px;
+}

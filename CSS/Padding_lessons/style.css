@@ -1,0 +1,109 @@
+/* ========================================================= */
+/*                CSS PADDING LESSON                         */
+/* ========================================================= */
+
+/*
+------------------------------------------------------------
+STEP 1: Basic Card Styling
+------------------------------------------------------------
+
+Creates a simple gray card centered on the page.
+*/
+
+.card {
+    color: #222222;          /* Text color */
+    background: lightgray;   /* Card background color */
+
+    width: 300px;            /* Fixed width */
+
+    margin-top: 50px;        /* Space above the card */
+
+    /* Center the card horizontally */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/*
+------------------------------------------------------------
+STEP 2: Equal Padding on All Sides
+------------------------------------------------------------
+
+Uncomment the line below to add 50px padding
+to all four sides.
+
+padding: 50px;
+*/
+
+
+/*
+------------------------------------------------------------
+STEP 3: Individual Padding Properties
+------------------------------------------------------------
+
+Instead of one value, you can set each side
+individually.
+
+Uncomment these lines to try them.
+*/
+
+/*
+padding-top: 20px;
+padding-right: 20px;
+padding-bottom: 20px;
+padding-left: 20px;
+*/
+
+
+/*
+------------------------------------------------------------
+STEP 4: Challenge Example (From Lesson)
+------------------------------------------------------------
+
+Try making the card match the provided design.
+
+Uncomment these lines.
+*/
+
+/*
+padding-top: 100px;
+padding-right: 100px;
+padding-bottom: 0;
+padding-left: 0;
+*/
+
+
+/*
+============================================================
+PADDING SHORTHAND (Extra Knowledge)
+============================================================
+
+1 value
+--------
+padding: 20px;
+(All four sides = 20px)
+
+2 values
+---------
+padding: 20px 40px;
+Top & Bottom = 20px
+Left & Right = 40px
+
+3 values
+---------
+padding: 20px 40px 10px;
+Top = 20px
+Left & Right = 40px
+Bottom = 10px
+
+4 values
+---------
+padding: 10px 20px 30px 40px;
+
+Top    = 10px
+Right  = 20px
+Bottom = 30px
+Left   = 40px
+
+(Remember: TRBL → Top Right Bottom Left)
+*/

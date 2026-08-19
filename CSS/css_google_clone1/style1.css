@@ -1,0 +1,22 @@
+/* =======================================================
+   Google Clone - CSS
+   Lesson: Linking CSS + Display Block
+   ======================================================= */
+
+/* Style the Google logo */
+img {
+    /* Turn the image into a block element */
+    display: block;
+
+    /* Set the width of the logo */
+    width: 500px;
+}
+
+/* Style the search input */
+input {
+    /* Turn the input into a block element */
+    display: block;
+
+    /* Set the width of the search box */
+    width: 400px;
+}

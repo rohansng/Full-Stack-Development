@@ -1,0 +1,45 @@
+/* ===================================================
+   GOOGLE CLONE
+   Lesson:
+   1. Divs
+   2. CSS Classes
+   3. Margin Top
+   =================================================== */
+
+/* ==========================
+   Main Container
+   ========================== */
+
+.main {
+
+    /* Push everything down */
+    margin-top: 100px;
+}
+
+
+/* ==========================
+   Google Logo
+   ========================== */
+
+.logo-img {
+
+    /* Image starts on a new line */
+    display: block;
+
+    /* Logo width */
+    width: 300px;
+}
+
+
+/* ==========================
+   Search Input
+   ========================== */
+
+.search-input {
+
+    /* Input starts on a new line */
+    display: block;
+
+    /* Search box width */
+    width: 400px;
+}

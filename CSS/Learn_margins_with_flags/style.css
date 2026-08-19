@@ -1,0 +1,280 @@
+/* ========================================================= */
+/* CSS LESSON : LEARN MARGINS VIA FLAGS                      */
+/* ========================================================= */
+
+/*
+==============================================================
+WHAT IS MARGIN?
+==============================================================
+
+Margin is the space OUTSIDE an element.
+
+Example:
+
+    Margin
+┌──────────────────────┐
+│      Border          │
+│ ┌──────────────────┐ │
+│ │     Padding      │ │
+│ │ ┌──────────────┐ │ │
+│ │ │   Content    │ │ │
+│ │ └──────────────┘ │ │
+│ └──────────────────┘ │
+└──────────────────────┘
+
+Margin pushes other elements away.
+
+It DOES NOT increase the size of the element.
+*/
+
+
+/* ========================================================= */
+/* BODY                                                      */
+/* ========================================================= */
+
+/*
+Browsers automatically give the body about 8px margin.
+
+Without margin:0;
+
+    □□□□□□□□□□□□□□□
+    □              □
+    □   Website    □
+    □              □
+    □□□□□□□□□□□□□□□
+
+With margin:0;
+
+█████████████████████████
+
+Everything starts from the edge.
+*/
+
+body{
+    margin:0;
+}
+
+
+/* ========================================================= */
+/* RED STRIPE                                                 */
+/* ========================================================= */
+
+.red{
+
+    /* Background color */
+    background:#c71226;
+
+    /* Height of stripe */
+    height:100px;
+
+    /*
+    margin-bottom creates space BELOW the element.
+
+    Challenge:
+    Add 100px margin-bottom.
+
+    Final solution uses 15px.
+    */
+
+    margin-bottom:15px;
+
+    /*
+    Earlier examples:
+
+    margin-top:10px;
+    margin-left:10px;
+    margin-right:10px;
+
+    These add space on the top,
+    left and right sides.
+    */
+}
+
+
+/* ========================================================= */
+/* BLUE STRIPE                                                */
+/* ========================================================= */
+
+.blue{
+
+    background:#0d1b88;
+
+    height:100px;
+
+    /*
+    Challenge:
+    Create the flag of The Gambia
+    using ONLY the blue box.
+
+    Solution:
+    Add margins above and below.
+    */
+
+    /* Space above */
+    margin-top:20px;
+
+    /* Space below */
+    margin-bottom:20px;
+}
+
+
+/* ========================================================= */
+/* GREEN STRIPE                                               */
+/* ========================================================= */
+
+.green{
+
+    background:#397327;
+
+    height:100px;
+}
+
+
+/* ========================================================= */
+/* MARGIN PROPERTIES                                          */
+/* ========================================================= */
+
+/*
+
+margin-top
+
+    ↑
+████████
+
+Moves the element downward by
+creating space above.
+
+
+margin-bottom
+
+████████
+    ↓
+
+Creates space below.
+
+
+margin-left
+
+← ████████
+
+Creates space on the left.
+
+
+margin-right
+
+████████ →
+
+Creates space on the right.
+
+
+margin
+
+margin:20px;
+
+Adds 20px margin on ALL FOUR SIDES.
+
+
+margin:10px 20px;
+
+Top & Bottom = 10px
+Left & Right = 20px
+
+
+margin:10px 20px 30px 40px;
+
+Top    = 10px
+Right  = 20px
+Bottom = 30px
+Left   = 40px
+
+*/
+
+
+/* ========================================================= */
+/* HOW THE FLAG IS CREATED                                    */
+/* ========================================================= */
+
+/*
+
+Step 1
+
+🟥
+🟦
+🟩
+
+
+Step 2
+
+Add
+
+.red{
+    margin-bottom:15px;
+}
+
+Result
+
+🟥
+
+🟦
+🟩
+
+
+Step 3
+
+Add
+
+.blue{
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+Result
+
+🟥
+
+🟦
+
+🟩
+
+The empty white spaces become
+the white stripes of The Gambia flag.
+
+*/
+
+
+/* ========================================================= */
+/* LESSON SUMMARY                                             */
+/* ========================================================= */
+
+/*
+
+✔ Margin = Space OUTSIDE an element.
+
+✔ Browsers add default margin to the body.
+
+✔ body{
+       margin:0;
+   }
+
+removes that default spacing.
+
+✔ margin-top
+Creates space above.
+
+✔ margin-bottom
+Creates space below.
+
+✔ margin-left
+Creates space on the left.
+
+✔ margin-right
+Creates space on the right.
+
+✔ Margin is commonly used to separate
+elements and improve page layout.
+
+✔ In this lesson, margins are used
+to create the white stripes of
+The Gambia's flag.
+
+*/

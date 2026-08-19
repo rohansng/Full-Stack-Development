@@ -1,0 +1,38 @@
+/* =======================================================
+   Centering an Image Using Margins
+   ======================================================= */
+
+img {
+
+    /* Set a fixed width.
+       Auto margins only work if the element DOES NOT
+       take up the full width of the page. */
+    width: 200px;
+
+    /* Images are inline elements by default.
+       Margin auto does NOT center inline elements.
+       Convert the image into a block element first. */
+    display: block;
+
+    /* Automatically divide the remaining horizontal
+       space equally on both sides, centering the image. */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =======================================================
+   THREE RULES FOR CENTERING WITH MARGINS
+   =======================================================
+
+   1. display: block;
+      -> Convert inline element into a block element.
+
+   2. Give it a width.
+      -> Example: width: 200px;
+
+   3. margin-left: auto;
+      margin-right: auto;
+      -> Browser automatically places equal space
+         on both sides, centering the element.
+
+   ======================================================= */

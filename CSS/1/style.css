@@ -1,0 +1,178 @@
+/* ============================================================
+   CSS BASICS
+   ============================================================ */
+
+/*
+CSS Syntax
+
+selector {
+    property: value;
+}
+
+selector  -> Which HTML element to style.
+property  -> What you want to change.
+value     -> The new setting for that property.
+*/
+
+/* ============================================================
+   BODY SELECTOR
+   ============================================================ */
+
+/*
+body selects the entire webpage.
+
+Everything inside the <body> tag will receive these styles.
+*/
+
+body {
+
+    /* ========================================================
+       BACKGROUND
+       ======================================================== */
+
+    /*
+    Changes the webpage background color.
+
+    Examples:
+    background: yellow;
+    background: blue;
+    background: red;
+    background: green;
+    background: saddlebrown;
+    */
+
+    background: saddlebrown;
+
+
+    /* ========================================================
+       COLOR
+       ======================================================== */
+
+    /*
+    Changes the text color.
+
+    Examples:
+    color: white;
+    color: black;
+    color: blue;
+    color: red;
+    color: chocolate;
+    */
+
+    color: white;
+
+
+    /* ========================================================
+       FONT SIZE
+       ======================================================== */
+
+    /*
+    Changes the size of the text.
+
+    px = Pixels
+
+    Examples:
+    font-size: 16px;
+    font-size: 20px;
+    font-size: 25px;
+    font-size: 40px;
+    */
+
+    font-size: 25px;
+
+
+    /* ========================================================
+       FONT WEIGHT
+       ======================================================== */
+
+    /*
+    Controls how bold the text appears.
+
+    Values:
+
+    lighter  -> Thin text
+    normal   -> Default thickness
+    bold     -> Thick text
+    */
+
+    font-weight: normal;
+
+
+    /* ========================================================
+       TEXT ALIGN
+       ======================================================== */
+
+    /*
+    Aligns text horizontally.
+
+    left   -> Left side
+    center -> Center
+    right  -> Right side
+    */
+
+    text-align: center;
+
+
+    /* ========================================================
+       MARGIN-TOP
+       ======================================================== */
+
+    /*
+    Adds empty space above the element.
+
+    Examples:
+    margin-top: 5px;
+    margin-top: 20px;
+    margin-top: 30px;
+    margin-top: 40px;
+    */
+
+    margin-top: 30px;
+
+}
+
+/* ============================================================
+   LESSON SUMMARY
+
+   HTML
+   ----
+   <link rel="stylesheet" href="styles.css">
+   Connects HTML with CSS.
+
+   CSS Properties Learned
+   ----------------------
+   1. background
+      Changes background color.
+
+   2. color
+      Changes text color.
+
+   3. font-size
+      Changes text size.
+
+   4. font-weight
+      Changes text thickness.
+
+   5. text-align
+      Aligns text.
+
+   6. margin-top
+      Adds space above an element.
+
+   CSS Formula
+   -----------
+   selector {
+       property: value;
+   }
+
+   Example
+   -------
+   body {
+       background: blue;
+       color: white;
+       font-size: 25px;
+       font-weight: bold;
+       text-align: center;
+       margin-top: 30px;
+   }
+============================================================ */

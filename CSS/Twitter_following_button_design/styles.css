@@ -1,0 +1,41 @@
+/* =====================================================
+   TWITTER FOLLOWING BUTTON
+   -----------------------------------------------------
+   Goal:
+   Style the button to look like Twitter's
+   "Following" button.
+
+   Properties used:
+   1. Text color
+   2. Border
+   3. Rounded corners
+   4. Background color
+   5. Padding
+   6. Bold text
+===================================================== */
+
+button {
+    /* Text color */
+    color: #0f1419;
+
+    /* Border */
+    border: 1px solid #cfd9de;
+
+    /* Rounded corners */
+    border-radius: 20px;
+
+    /* White background */
+    background: white;
+
+    /* Padding */
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    /* Bold text */
+    font-weight: bold;
+
+    /* Cursor changes on hover */
+    cursor: pointer;
+}
